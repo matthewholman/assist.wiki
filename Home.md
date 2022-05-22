@@ -2,9 +2,9 @@ Welcome to the assist wiki!
 
 You access the ephemeris files adding equivalent versions of these lines to your .bash_profile .
 
-<code>export REB_DIR=/Users/mholman/rebound<br>
-export REBX_DIR=/Users/mholman/reboundx
-export ASSIST_DIR=/Users/mholman/assist</code>
+<code>export REB_DIR=/Users/mholman/rebound</code>
+<code>export REBX_DIR=/Users/mholman/reboundx</code>
+<code>export ASSIST_DIR=/Users/mholman/assist</code>
 
 <code>
 export JPL_PLANET_EPHEM=/Users/mholman/reboundx/examples/ephem_forces/linux_m13000p17000.441
