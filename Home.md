@@ -11,3 +11,7 @@ export ASSIST_DIR=/Users/mholman/assist
 export JPL_PLANET_EPHEM=/Users/mholman/reboundx/examples/ephem_forces/linux_m13000p17000.441
 
 export JPL_SB_EPHEM=/Users/mholman/reboundx/examples/ephem_forces/sb441-n16.bsp
+
+You can find the SPK files and documentation here:
+
+ftp://ssd.jpl.nasa.gov/pub/eph/small_bodies/asteroids_de441/
