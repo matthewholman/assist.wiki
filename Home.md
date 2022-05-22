@@ -3,7 +3,9 @@ Welcome to the assist wiki!
 You access the ephemeris files adding equivalent versions of these lines to your .bash_profile .
 
 <code>export REB_DIR=/Users/mholman/rebound</code>
+
 <code>export REBX_DIR=/Users/mholman/reboundx</code>
+
 <code>export ASSIST_DIR=/Users/mholman/assist</code>
 
 <code>
