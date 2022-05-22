@@ -12,6 +12,10 @@ export JPL_PLANET_EPHEM=/Users/mholman/reboundx/examples/ephem_forces/linux_m130
 
 export JPL_SB_EPHEM=/Users/mholman/reboundx/examples/ephem_forces/sb441-n16.bsp
 
+You can download the DE441 ephemeris file here:
+
+https://ssd.jpl.nasa.gov/ftp/eph/planets/Linux/de441/linux_m13000p17000.441
+
 You can find the SPK files and documentation here:
 
 ftp://ssd.jpl.nasa.gov/pub/eph/small_bodies/asteroids_de441/
