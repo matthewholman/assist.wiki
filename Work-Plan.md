@@ -1,9 +1,7 @@
 * Ask Hanno about assist_free issue
 * Finish, document, and store the test suite
 * Recover 2020 CD3 orbit fit work
-* Plan for finishing Scholarly Studies work:
-* Review the budget
-* Find out how quickly the money needs to be spent
+* Review the Scholar Studies budget, find out how quickly the money needs to be spent
 * Arya plugs in the higher order terms
 * Arya plugs in the variational equations
 * Matt recovers tests of variational equations
