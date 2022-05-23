@@ -1,9 +1,6 @@
-Ask Hanno about assist_free issue
-
-Finish, document, and store the test suite
-
-Recover 2020 CD3 orbit fit work
-
+* Ask Hanno about assist_free issue
+* Finish, document, and store the test suite
+* Recover 2020 CD3 orbit fit work
 * Plan for finishing Scholarly Studies work:
 * Review the budget
 * Find out how quickly the money needs to be spent
