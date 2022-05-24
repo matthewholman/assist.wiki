@@ -3,6 +3,7 @@
 * Arya plugs in the higher order terms
 * Arya plugs in the variational equations
 * Matt recovers tests of variational equations
+* Matt streamlines the example jupyter notebook
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
 * Arya reviews tests of terms and variational equations
