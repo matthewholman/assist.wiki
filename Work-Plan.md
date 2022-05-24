@@ -6,6 +6,7 @@
 * Matt streamlines the example jupyter notebook
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
+* Need to get constants and parameters from the DE441 file, when possible
 * Arya reviews tests of terms and variational equations
 * Matt adds more non-grav terms
 * Matt works on satellite orbit fitting
