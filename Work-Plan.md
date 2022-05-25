@@ -1,7 +1,5 @@
 * Ask Hanno about assist_free issue
 * Finish, document, and store the test suite
-* Arya plugs in the higher order terms
-* Arya plugs in the variational equations
 * Matt recovers tests of variational equations
 * Matt streamlines the example jupyter notebook
 * Matt writes a version of store_function that stores the chebyshev coefficients
@@ -12,6 +10,9 @@
 * Matt works on satellite orbit fitting
 * Matt recovers 2020 CD3 orbit fit work
 * Plan the next visit -- in 4-6 weeks
+* Clean up and document the higher order and variational code in assist.c
 
 Finished
 * Review the Scholar Studies budget, find out how quickly the money needs to be spent. DONE
+* Arya plugs in the higher order terms. DONE
+* Arya plugs in the variational equations. DONE
