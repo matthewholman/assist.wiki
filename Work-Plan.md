@@ -6,7 +6,7 @@
 * Matt writes a routine that reads the coefficients and computes positions/velocities
 * Need to get constants and parameters from the DE441 file, when possible
 * Arya reviews tests of terms and variational equations
-* Matt adds more non-grav terms
+* Matt adds more non-grav terms (also need to be able to adjust the non-grav parameters)
 * Matt works on satellite orbit fitting
 * Matt recovers 2020 CD3 orbit fit work
 * Plan the next visit -- in 4-6 weeks
