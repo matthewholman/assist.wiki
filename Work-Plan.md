@@ -1,6 +1,5 @@
 * Ask Hanno about assist_free issue
 * Finish, document, and store the test suite
-* Matt recovers tests of variational equations
 * Matt streamlines the example jupyter notebook
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
@@ -16,3 +15,4 @@ Finished
 * Review the Scholar Studies budget, find out how quickly the money needs to be spent. DONE
 * Arya plugs in the higher order terms. DONE
 * Arya plugs in the variational equations. DONE
+* Matt recovers tests of variational equations. DONE
