@@ -8,7 +8,6 @@
 * Matt adds more non-grav terms (also need to be able to adjust the non-grav parameters)
 * Matt works on satellite orbit fitting
 * Matt recovers 2020 CD3 orbit fit work
-* Plan the next visit -- in 4-6 weeks
 * Clean up and document the higher order and variational code in assist.c
 
 Finished
@@ -16,3 +15,4 @@ Finished
 * Arya plugs in the higher order terms. DONE
 * Arya plugs in the variational equations. DONE
 * Matt recovers tests of variational equations. DONE
+* Plan the next visit -- in 4-6 weeks. DONE
