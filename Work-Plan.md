@@ -3,7 +3,6 @@
 * Matt streamlines the example jupyter notebook
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
-* Need to get constants and parameters from the DE441 file, when possible
 * Arya reviews tests of terms and variational equations
 * Matt finalizes python wrapper
 * Matt adds more non-grav terms (also need to be able to adjust the non-grav parameters)
@@ -18,3 +17,4 @@ Finished
 * Matt recovers tests of variational equations. DONE
 * Plan the next visit -- in 4-6 weeks. DONE
 * Clean up and document the higher order and variational code in assist.c  DONE
+* Need to get constants and parameters from the DE441 file, when possible  DONE
