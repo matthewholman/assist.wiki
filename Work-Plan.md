@@ -1,10 +1,13 @@
 * Ask Hanno about assist_free issue
 * Finish, document, and store the test suite
+* Add means of passing in non-grav parameters
 * Matt streamlines the example jupyter notebook
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
 * Arya reviews tests of terms and variational equations
 * Matt finalizes python wrapper
+
+Postponed
 * Matt adds more non-grav terms (also need to be able to adjust the non-grav parameters)
 * Matt works on satellite orbit fitting
 * Matt recovers 2020 CD3 orbit fit work
