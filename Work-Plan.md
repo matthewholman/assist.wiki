@@ -3,6 +3,8 @@ To Do
 * Finish, document, and store the test suite
 * Matt streamlines the example jupyter notebook
 * Arya reviews tests of terms and variational equations
+* Move xo, yo, zo values to assist struct
+* Move output file pointers to assist struct
 * Matt finalizes python wrapper
 
 Postponed
