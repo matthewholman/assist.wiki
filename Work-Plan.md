@@ -1,7 +1,6 @@
 To Do
 * Ask Hanno about assist_free issue
 * Finish, document, and store the test suite
-* Add means of passing in non-grav parameters
 * Matt streamlines the example jupyter notebook
 * Arya reviews tests of terms and variational equations
 * Matt finalizes python wrapper
@@ -22,3 +21,4 @@ Finished
 * Plan the next visit -- in 4-6 weeks. DONE
 * Clean up and document the higher order and variational code in assist.c  DONE
 * Need to get constants and parameters from the DE441 file, when possible  DONE
+* Add means of passing in non-grav parameters
