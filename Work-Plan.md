@@ -6,6 +6,7 @@ To Do
 * Move xo, yo, zo values to assist struct
 * Move output file pointers to assist struct
 * Matt finalizes python wrapper
+* Incorporate a caching system into the all_ephem routine.
 
 Postponed
 * Matt writes a version of store_function that stores the chebyshev coefficients
