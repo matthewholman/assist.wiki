@@ -3,12 +3,12 @@ To Do
 * Finish, document, and store the test suite
 * Matt streamlines the example jupyter notebook
 * Arya reviews tests of terms and variational equations
-* Move xo, yo, zo values to assist struct
-* Move output file pointers to assist struct
 * Matt finalizes python wrapper
 * Incorporate a caching system into the all_ephem routine.
 
 Postponed
+* Move xo, yo, zo values to assist struct
+* Move output file pointers to assist struct
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
 * Matt adds more non-grav terms (also need to be able to adjust the non-grav parameters)
