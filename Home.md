@@ -19,3 +19,5 @@ https://ssd.jpl.nasa.gov/ftp/eph/planets/Linux/de441/linux_m13000p17000.441
 You can find the SPK files and documentation here:
 
 ftp://ssd.jpl.nasa.gov/pub/eph/small_bodies/asteroids_de441/sb441-n16.bsp
+
+By default, the code looks for the ephemeris files in the assist/data directory, unless the environment variables are set as above.
