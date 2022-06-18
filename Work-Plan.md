@@ -11,7 +11,7 @@ Postponed
 * Move output file pointers to assist struct
 * Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
-* Matt adds more non-grav terms (also need to be able to adjust the non-grav parameters)
+* Matt adds more non-grav terms
 * Matt works on satellite orbit fitting
 * Matt recovers 2020 CD3 orbit fit work
 
@@ -24,4 +24,6 @@ Finished
 * Plan the next visit -- in 4-6 weeks. DONE
 * Clean up and document the higher order and variational code in assist.c  DONE
 * Need to get constants and parameters from the DE441 file, when possible  DONE
-* Add means of passing in non-grav parameters
+* Add means of passing in non-grav parameters. DONE
+* Add means of adjusting the non-grav parameters.  DONE
+* Develop and test code for variations of non-grav terms.  DONE
