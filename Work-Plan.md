@@ -1,4 +1,5 @@
 To Do
+* See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.
 * Find and describe the term that has the larger error.
 * Circulate draft
 * Ask for help with pypi installation
