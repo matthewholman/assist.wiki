@@ -1,4 +1,7 @@
 To Do
+* Find and describe the term that has the larger error.
+* Circulate draft
+* Ask for help with pypi installation
 * Ask Hanno about assist_free issue
 * Finish, document, and store the test suite
 * Matt streamlines the example jupyter notebook
