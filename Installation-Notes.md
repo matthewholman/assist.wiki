@@ -1,0 +1,26 @@
+1. Create a new virtual environment by
+mkdir test_env
+cd test_env
+python -m venv .
+
+2. Copy the relevant stuff
+
+cp -r ~/assist.v2/src .
+cp -r ~/assist.v2/assist .
+cp ~/assist.v2/README.rst .
+cp ~/assist.v2/setup.py .
+
+3. Active the virtual environment
+source bin/activate
+
+4. Install assist and rebound
+pip install .
+
+5. Make symbolic link to library
+
+ln -s lib/python3.8/site-packages/libassist.cpython-38-darwin.so 
+
+6. Test the installation
+
+python
+import assist
