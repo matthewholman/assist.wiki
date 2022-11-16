@@ -1,12 +1,16 @@
 To Do
 * See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.
 * Find and describe the term that has the larger error.
-* Circulate draft
-* Ask for help with pypi installation
-* Ask Hanno about assist_free issue
-* Finish, document, and store the test suite
-* Matt streamlines the example jupyter notebook
-* Arya reviews tests of terms and variational equations
+* Make a couple of example notebooks and codes.
+* Package the examples.
+* Incorporate tests into pypi package.
+* Finish documentation on github and readthedocs. (readthedocs requires that the github site be public.)
+* Ask Hanno about assist_free issue.
+* Implement changes to needed to fully use Weryk's updated ephemeris code.
+* Ask Hanno about the symbolic link issue.
+* Benchmark ASSIST against JPL.
+* Arya reviews tests of terms and variational equations.
+* Investigate the origin of the quadratic error growth.
 * Matt finalizes python wrapper
 * Incorporate a caching system into the all_ephem routine.
 
@@ -19,7 +23,6 @@ Postponed
 * Matt works on satellite orbit fitting
 * Matt recovers 2020 CD3 orbit fit work
 
-
 Finished
 * Review the Scholar Studies budget, find out how quickly the money needs to be spent. DONE
 * Arya plugs in the higher order terms. DONE
@@ -31,3 +34,5 @@ Finished
 * Add means of passing in non-grav parameters. DONE
 * Add means of adjusting the non-grav parameters.  DONE
 * Develop and test code for variations of non-grav terms.  DONE
+* Circulate draft. DONE
+* Ask for help with pypi installation. DONE
