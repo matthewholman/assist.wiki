@@ -8,7 +8,7 @@ To Do
 * Ask Hanno about assist_free issue.
 * Implement changes to needed to fully use Weryk's updated ephemeris code.
 * Ask Hanno about the symbolic link issue.
-* Benchmark ASSIST against JPL.
+* Benchmark ASSIST against JPL and other codes.
 * Arya reviews tests of terms and variational equations.
 * Investigate the origin of the quadratic error growth.
 * Matt finalizes python wrapper
