@@ -1,6 +1,9 @@
 1. Create a new virtual environment by
+
 mkdir test_env
+
 cd test_env
+
 python -m venv .
 
 2. Copy the relevant stuff
