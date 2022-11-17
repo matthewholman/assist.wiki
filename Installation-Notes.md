@@ -13,10 +13,12 @@ cp ~/assist.v2/README.rst .
 
 cp ~/assist.v2/setup.py .
 
-3. Active the virtual environment
+3. Activate the virtual environment
+
 source bin/activate
 
 4. Install assist and rebound
+
 pip install .
 
 5. Make symbolic link to library
