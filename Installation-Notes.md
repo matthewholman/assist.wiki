@@ -6,8 +6,11 @@ python -m venv .
 2. Copy the relevant stuff
 
 cp -r ~/assist.v2/src .
+
 cp -r ~/assist.v2/assist .
+
 cp ~/assist.v2/README.rst .
+
 cp ~/assist.v2/setup.py .
 
 3. Active the virtual environment
