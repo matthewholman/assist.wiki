@@ -1,8 +1,8 @@
 To Do
+* Implement changes to needed to fully use Weryk's updated ephemeris code.
 * See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.
 * Investigate the origin of the quadratic error growth.
 * Find and describe the term that has the larger error.
-* Implement changes to needed to fully use Weryk's updated ephemeris code.
 * Make a couple of example notebooks and codes.
 * Package the examples.
 * Incorporate tests into pypi package.
