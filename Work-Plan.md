@@ -1,16 +1,15 @@
 To Do
 * See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.
+* Investigate the origin of the quadratic error growth.
 * Find and describe the term that has the larger error.
+* Implement changes to needed to fully use Weryk's updated ephemeris code.
 * Make a couple of example notebooks and codes.
 * Package the examples.
 * Incorporate tests into pypi package.
 * Finish documentation on github and readthedocs. (readthedocs requires that the github site be public.)
 * Ask Hanno about assist_free issue.
-* Implement changes to needed to fully use Weryk's updated ephemeris code.
 * Benchmark ASSIST against JPL and other codes.
 * Arya reviews tests of terms and variational equations.
-* Investigate the origin of the quadratic error growth.
-* Matt finalizes python wrapper
 * Incorporate a caching system into the all_ephem routine.
 
 Postponed
@@ -36,3 +35,4 @@ Finished
 * Circulate draft. DONE
 * Ask for help with pypi installation. DONE
 * Ask Hanno about the symbolic link issue. RESOLVED
+* Matt finalizes python wrapper
