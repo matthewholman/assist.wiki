@@ -1,5 +1,5 @@
 To Do
-* Implement changes to needed to fully use Weryk's updated ephemeris code.
+
 * See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.
 * Investigate the origin of the quadratic error growth.
 * Find and describe the term that has the larger error.
@@ -36,3 +36,4 @@ Finished
 * Ask for help with pypi installation. DONE
 * Ask Hanno about the symbolic link issue. RESOLVED
 * Matt finalizes python wrapper
+* Implement changes to needed to fully use Weryk's updated ephemeris code. DONE
