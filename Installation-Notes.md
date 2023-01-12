@@ -28,6 +28,8 @@ pip install assist
 
 5. Make symbolic link to library
 
+Ignore for now.
+
 #ln -s lib/python3.8/site-packages/libassist.cpython-38-darwin.so 
 
 6. Test the installation
