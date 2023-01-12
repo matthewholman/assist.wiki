@@ -8,13 +8,15 @@ python -m venv .
 
 2. Copy the relevant stuff
 
-cp -r ~/assist.v2/src .
+Ignore for now.
 
-cp -r ~/assist.v2/assist .
+#cp -r ~/assist.v2/src .
 
-cp ~/assist.v2/README.rst .
+#cp -r ~/assist.v2/assist .
 
-cp ~/assist.v2/setup.py .
+#cp ~/assist.v2/README.rst .
+
+#cp ~/assist.v2/setup.py .
 
 3. Activate the virtual environment
 
@@ -22,13 +24,14 @@ source bin/activate
 
 4. Install assist and rebound
 
-pip install .
+pip install assist
 
 5. Make symbolic link to library
 
-ln -s lib/python3.8/site-packages/libassist.cpython-38-darwin.so 
+#ln -s lib/python3.8/site-packages/libassist.cpython-38-darwin.so 
 
 6. Test the installation
 
-python
-import assist
+python import assist
+
+assist.all_ephem
