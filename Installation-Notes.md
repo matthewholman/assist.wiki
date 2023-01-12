@@ -22,6 +22,8 @@ Ignore for now.
 
 source bin/activate
 
+3.1 (If needed) pip install wheel (note: assist-1.0.1b7 fails to install in new virtual environment - wheel is not available. Was not a problem with previous version of assist on Pypi)
+
 4. Install assist and rebound
 
 pip install assist
