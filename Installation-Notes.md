@@ -1,38 +1,40 @@
-1. Create a new virtual environment by
+(Step 1 & 3 for a clean install in a virtual environment. Steps 2 & 5 are no longer needed. Step 3.1 seems to be required as of release 1.0.1b7. Why?)
 
-mkdir test_env
+ 1. Create a new virtual environment by
 
-cd test_env
+`mkdir test_env`
 
-python -m venv .
+`cd test_env`
+
+`python -m venv .`
 
 2. Copy the relevant stuff
 
 Ignore for now.
 
-#cp -r ~/assist.v2/src .
+`#cp -r ~/assist.v2/src .`
 
-#cp -r ~/assist.v2/assist .
+`#cp -r ~/assist.v2/assist .`
 
-#cp ~/assist.v2/README.rst .
+`#cp ~/assist.v2/README.rst .`
 
-#cp ~/assist.v2/setup.py .
+`#cp ~/assist.v2/setup.py .`
 
 3. Activate the virtual environment
 
-source bin/activate
+`source bin/activate`
 
-3.1 (If needed) pip install wheel (note: assist-1.0.1b7 fails to install in new virtual environment - wheel is not available. Was not a problem with previous version of assist on Pypi)
+3.1 (If needed) `pip install wheel` (note: assist-1.0.1b7 fails to install in new virtual environment - wheel is not available. Was not a problem with previous version of assist on Pypi)
 
 4. Install assist and rebound
 
-pip install assist
+`pip install assist`
 
 5. Make symbolic link to library
 
 Ignore for now.
 
-#ln -s lib/python3.8/site-packages/libassist.cpython-38-darwin.so 
+`#ln -s lib/python3.8/site-packages/libassist.cpython-38-darwin.so `
 
 6. Test the installation
 
