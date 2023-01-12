@@ -34,6 +34,8 @@ Ignore for now.
 
 6. Test the installation
 
-python import assist
+python --> yields a python shell
+
+import assist
 
 assist.all_ephem
