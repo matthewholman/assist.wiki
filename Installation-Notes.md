@@ -1,8 +1,10 @@
-**(Step 1 & 3 for a clean install in a virtual environment. **
+(
+**Step 1 & 3 for a clean install in a virtual environment. **
 
-**Steps 2 & 5 are no longer needed. **
+**Steps 2 & 5 are no longer needed.**
 
-**Step 3.1 seems to be required as of release 1.0.1b7. Why?)**
+**Step 3.1 seems to be required as of release 1.0.1b7. Why?**
+)
 
 1. Create a new virtual environment (_for a clean install_)
 
