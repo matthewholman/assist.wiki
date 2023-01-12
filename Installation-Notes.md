@@ -1,12 +1,12 @@
 (Step 1 & 3 for a clean install in a virtual environment. Steps 2 & 5 are no longer needed. Step 3.1 seems to be required as of release 1.0.1b7. Why?)
 
- 1. Create a new virtual environment by
+1. Create a new virtual environment by
 
 `mkdir test_env`
 
 `cd test_env`
 
-`python -m venv .`
+ `python -m venv .`
 
 2. Copy the relevant stuff
 
