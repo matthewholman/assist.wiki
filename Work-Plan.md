@@ -1,21 +1,9 @@
 To Do
-
-* See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.
-* Investigate the origin of the quadratic error growth.
 * Find and describe the term that has the larger error.
-* Make a couple of example notebooks and codes.
-* Package the examples.
-* Incorporate tests into pypi package.
 * Finish documentation on github and readthedocs. (readthedocs requires that the github site be public.)
-* Ask Hanno about assist_free issue.
-* Benchmark ASSIST against JPL and other codes.
-* Arya reviews tests of terms and variational equations.
-* Incorporate a caching system into the all_ephem routine.
+* Benchmark ASSIST against JPL and other codes.  
 
 Postponed
-* Move xo, yo, zo values to assist struct
-* Move output file pointers to assist struct
-* Matt writes a version of store_function that stores the chebyshev coefficients
 * Matt writes a routine that reads the coefficients and computes positions/velocities
 * Matt adds more non-grav terms
 * Matt works on satellite orbit fitting
@@ -35,5 +23,16 @@ Finished
 * Circulate draft. DONE
 * Ask for help with pypi installation. DONE
 * Ask Hanno about the symbolic link issue. RESOLVED
-* Matt finalizes python wrapper
+* Matt finalizes python wrapper.  Hanno
 * Implement changes to needed to fully use Weryk's updated ephemeris code. DONE
+* See if the limited precision in the time in Weryk's code might be responsible for the errors during the Apophis encounter.  DONE
+* Investigate the origin of the quadratic error growth.  DONE
+* Make a couple of example notebooks and codes.  Hanno. DONE
+* Package the examples.  Hanno. DONE
+* Incorporate tests into pypi package. DONE
+* Ask Hanno about assist_free issue.  Hanno. DONE
+* Arya reviews tests of terms and variational equations. DONE
+* Incorporate a caching system into the all_ephem routine.  Hanno. DONE
+* Move xo, yo, zo values to assist struct  Hanno. DONE
+* Move output file pointers to assist struct  Hanno. DONE
+* Matt writes a version of store_function that stores the chebyshev coefficients  Hanno. DONE
